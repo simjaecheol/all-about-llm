@@ -12,9 +12,9 @@ export function renderLanding(container) {
       <div class="landing-wrap">
         <section class="hero-bar">
           <div class="hero-copy">
-            <div class="eyebrow">INTERACTIVE VISUAL KNOWLEDGE HUB · 7 TRACKS · 29 TOPICS</div>
+            <div class="eyebrow">INTERACTIVE VISUAL KNOWLEDGE HUB · 7 TRACKS · 30 TOPICS</div>
             <h1>LLM의 원리와 흐름을 <span style="color:var(--cyan)">눈으로 보고 직접 조작</span>하며 이해하기</h1>
-            <p>긴 텍스트 대신 <b>9개의 인터랙티브 시뮬레이터(⚡)</b>와 <b>20개의 스텝별 흐름 애니메이션(▶)</b>으로 LLM 기초부터 학습, 추론 최적화, RAG, 에이전트, 보안까지 핵심 메커니즘을 직관적으로 탐색합니다.</p>
+            <p>긴 텍스트 대신 <b>9개의 인터랙티브 시뮬레이터(⚡)</b>와 <b>21개의 스텝별 흐름 애니메이션(▶)</b>으로 LLM 기초부터 학습, 추론 최적화, RAG, 에이전트, 보안까지 핵심 메커니즘을 직관적으로 탐색합니다.</p>
           </div>
           <div class="role-pills" role="tablist" aria-label="역할별 추천 경로">
             ${ROLES.map((r) => `
