@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>All About LLM — Interactive Visual Guide</title>
+  <meta name="description" content="LLM 원리와 아키텍처 Flow를 애니메이션과 인터랙티브 시뮬레이터로 직관적으로 이해하는 지식 허브" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="./app/styles/tokens.css" />
+  <link rel="stylesheet" href="./app/styles/layout.css" />
+</head>
+<body>
+  <div id="app" class="app-root">
+    <!-- Top Glass Header -->
+    <header class="top-header" id="top-header">
+      <div class="header-left">
+        <button class="icon-chip" id="btn-menu" title="트랙 목록 (M)" aria-label="트랙 목록 열기">
+          <span class="ico">☰</span><span class="btn-label">트랙</span>
+        </button>
+        <a class="brand" href="#/">
+          <span class="brand-mark">◈</span>
+          <span>All About <strong>LLM</strong></span>
+        </a>
+        <nav class="breadcrumb" id="breadcrumb" aria-label="현재 위치"></nav>
+      </div>
+      <div class="header-right">
+        <button class="icon-chip" id="btn-search" title="빠른 검색 (Ctrl+K 또는 /)" aria-label="검색">
+          <span class="ico">⌕</span><span class="btn-label">검색</span><kbd>⌘K</kbd>
+        </button>
+        <button class="icon-chip" id="btn-glossary" title="용어집 (G)" aria-label="용어집">
+          <span class="ico">Aa</span><span class="btn-label">용어집</span>
+        </button>
+        <button class="icon-chip accent-chip" id="btn-drawer" title="해설 서랍 (D)" aria-label="해설 보기" hidden>
+          <span class="ico">◫</span><span class="btn-label">해설</span><kbd>D</kbd>
+        </button>
+        <button class="icon-chip icon-only" id="btn-theme" title="테마 전환" aria-label="다크/라이트 테마 전환">☾</button>
+      </div>
+    </header>
+
+    <!-- Main Full-Canvas Viewport -->
+    <main class="main-canvas" id="main-canvas">
+      <div class="canvas-dot-grid" aria-hidden="true"></div>
+      <div id="view-root" class="view-root"></div>
+    </main>
+
+    <!-- Left Track Navigation Drawer -->
+    <div class="backdrop" id="menu-backdrop" hidden></div>
+    <aside class="nav-drawer" id="nav-drawer" aria-label="트랙 네비게이션">
+      <div class="drawer-head">
+        <div>
+          <div class="eyebrow">CURRICULUM</div>
+          <h3>7개 핵심 트랙 · 29개 토픽</h3>
+        </div>
+        <button class="close-btn" id="btn-close-menu" aria-label="닫기">✕</button>
+      </div>
+      <div class="nav-drawer-body" id="nav-drawer-body"></div>
+    </aside>
+
+    <!-- Right Slide-Over Explanation Drawer -->
+    <aside class="explain-drawer" id="explain-drawer" aria-label="토픽 상세 해설">
+      <div class="drawer-head">
+        <div>
+          <div class="eyebrow" id="explain-eyebrow">DEEP DIVE</div>
+          <h3 id="explain-title">핵심 원리 요약</h3>
+        </div>
+        <button class="close-btn" id="btn-close-drawer" aria-label="닫기">✕</button>
+      </div>
+      <div class="explain-body" id="explain-body"></div>
+    </aside>
+
+    <!-- Search Modal -->
+    <div class="modal-overlay" id="search-modal" hidden>
+      <div class="modal-card" role="dialog" aria-modal="true" aria-label="토픽 및 용어 검색">
+        <div class="search-input-wrap">
+          <span class="ico">⌕</span>
+          <input id="search-input" type="text" placeholder="토픽, 키워드, 용어 검색 (예: Attention, KV Cache, MCP, LoRA...)" autocomplete="off" />
+          <kbd>ESC</kbd>
+        </div>
+        <div class="search-results" id="search-results"></div>
+      </div>
+    </div>
+
+    <!-- Glossary Modal -->
+    <div class="modal-overlay" id="glossary-modal" hidden>
+      <div class="modal-card modal-wide" role="dialog" aria-modal="true" aria-label="LLM 핵심 용어집">
+        <div class="drawer-head">
+          <div>
+            <div class="eyebrow">GLOSSARY</div>
+            <h3>LLM 핵심 용어 사전</h3>
+          </div>
+          <button class="close-btn" id="btn-close-glossary" aria-label="닫기">✕</button>
+        </div>
+        <div class="glossary-filter-wrap">
+          <input id="glossary-input" type="text" placeholder="용어 필터링..." autocomplete="off" />
+        </div>
+        <div class="glossary-list" id="glossary-list"></div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./app/main.js"></script>
+</body>
+</html>

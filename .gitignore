@@ -22,5 +22,6 @@ gha-creds-*.json
 
 # skills
 .agents/
+.superpowers/
 skills-lock.json
 .obsidian/
