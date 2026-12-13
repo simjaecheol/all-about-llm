@@ -1,7 +1,8 @@
 ---
+layout: default
 title: Transformer
-parent: LLM이란 무엇인가?
-nav_order: 2
+parent: LLM 기초 원리
+nav_order: 4
 ---
 
 # Transformer

@@ -1,7 +1,8 @@
 ---
+layout: default
 title: Embedding
-parent: LLM이란 무엇인가?
-nav_order: 5
+parent: LLM 기초 원리
+nav_order: 2
 ---
 
 # Embedding
@@ -461,4 +462,4 @@ def batch_embedding(embedding_model):
 
 ## 관련 문서
 
-- **[RAG에서의 임베딩 활용](../RAG/embedding.md)**: RAG 시스템에서 임베딩을 활용한 문서 검색과 질문 답변 시스템 구축 방법
+- **[RAG에서의 임베딩·벡터 검색 활용](../RAG/retrieval-and-vector-db.md)**: RAG 시스템에서 임베딩, 벡터 DB, 하이브리드 검색을 활용한 문서 검색과 질문 답변 시스템 구축 방법

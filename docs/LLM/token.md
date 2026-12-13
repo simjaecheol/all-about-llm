@@ -1,7 +1,8 @@
 ---
+layout: default
 title: Token
-parent: LLM이란 무엇인가?
-nav_order: 4
+parent: LLM 기초 원리
+nav_order: 1
 ---
 
 # Token

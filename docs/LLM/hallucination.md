@@ -1,7 +1,8 @@
 ---
+layout: default
 title: Hallucination
-parent: LLM이란 무엇인가?
-nav_order: 8
+parent: LLM 기초 원리
+nav_order: 6
 ---
 
 # Hallucination

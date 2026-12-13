@@ -1,7 +1,8 @@
 ---
+layout: default
 title: Encoder-Decoder 모델 구조
-parent: LLM이란 무엇인가?
-nav_order: 3
+parent: LLM 기초 원리
+nav_order: 5
 ---
 
 # Encoder-Decoder 모델 구조
